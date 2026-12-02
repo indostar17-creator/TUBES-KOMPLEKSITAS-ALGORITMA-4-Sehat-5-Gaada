@@ -28,6 +28,7 @@ Studi kasus yang diangkat adalah sistem pencarian data mahasiswa berdasarkan Nom
 Program ini akan mengimplementasikan dua pendekatan Sequential Search, yaitu iteratif menggunakan perulangan dan rekursif menggunakan pemanggilan fungsi secara berulang. Kedua pendekatan akan dibandingkan berdasarkan kompleksitas waktu secara teoretis dan hasil pengukuran running time.
 
 4. Deskripsi Dua Algoritma
+   
 4.1 Sequential Search Iteratif
 Sequential Search iteratif merupakan metode pencarian data dengan memeriksa setiap elemen pada array secara berurutan menggunakan perulangan, dimulai dari elemen pertama hingga elemen yang dicari ditemukan atau seluruh elemen telah diperiksa.
 
