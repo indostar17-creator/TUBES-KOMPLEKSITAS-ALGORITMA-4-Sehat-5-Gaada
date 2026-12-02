@@ -27,14 +27,13 @@ Studi kasus yang diangkat adalah sistem pencarian data mahasiswa berdasarkan Nom
 
 Program ini akan mengimplementasikan dua pendekatan Sequential Search, yaitu iteratif menggunakan perulangan dan rekursif menggunakan pemanggilan fungsi secara berulang. Kedua pendekatan akan dibandingkan berdasarkan kompleksitas waktu secara teoretis dan hasil pengukuran running time.
 
-4. Deskripsi Dua Algoritma
+3. Deskripsi Dua Algoritma
    
-4.1 Sequential Search Iteratif
+3.1 Sequential Search Iteratif
 Sequential Search iteratif merupakan metode pencarian data dengan memeriksa setiap elemen pada array secara berurutan menggunakan perulangan, dimulai dari elemen pertama hingga elemen yang dicari ditemukan atau seluruh elemen telah diperiksa.
 
 Pada implementasinya, program akan membandingkan NIM mahasiswa pada setiap elemen dengan NIM yang dimasukkan oleh pengguna. Apabila ditemukan kecocokan, program akan mengembalikan posisi data tersebut. Apabila seluruh elemen telah diperiksa dan tidak ditemukan kecocokan, program akan mengembalikan nilai penanda bahwa data tidak ditemukan.
 
-4.2 Sequential Search Rekursif
+3.2 Sequential Search Rekursif
 Sequential Search rekursif merupakan metode pencarian data yang menggunakan fungsi untuk memanggil dirinya sendiri dalam memeriksa elemen array secara berurutan.
 Proses pencarian dimulai dari indeks pertama. Fungsi akan membandingkan NIM pada indeks saat ini dengan NIM yang dicari. Apabila ditemukan kecocokan, fungsi mengembalikan posisi data tersebut. Namun, apabila belum ditemukan, fungsi akan memanggil dirinya kembali dengan indeks berikutnya hingga data ditemukan atau mencapai akhir array sebagai kondisi penghentian (base case).
-
