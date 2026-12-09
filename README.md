@@ -140,6 +140,24 @@ Aplikasi dikembangkan menggunakan bahasa pemrograman Java dan dijalankan melalui
 6. Gunakan tombol Salin tabel (Markdown) untuk menyalin hasil pengujian ke README.
 
 **Dataset yang digunakan:**
+*Langkah menjalankan aplikasi:*
+1. Clone repository GitHub kelompok.
+2. Buka folder proyek menggunakan Visual Studio Code.
+3. Pastikan file program berada pada struktur folder yang sesuai.
+4. Buka file src/index.html menggunakan Live Server.
+5. Masukkan NIM yang ingin dicari pada aplikasi.
+6. Jalankan pencarian menggunakan pendekatan iteratif dan rekursif.
+7. Amati hasil pencarian yang ditampilkan.
+
+*Langkah menjalankan pengukuran running time:*
+1. Buka file src/algoritma.js.
+2. Pastikan implementasi iteratif dan rekursif telah sesuai dengan algoritma Sequential Search.
+3. Buka halaman pengukur running time melalui Live Server.
+4. Klik tombol Jalankan pengukuran.
+5. Amati hasil pengukuran pada tabel dan grafik.
+6. Gunakan tombol Salin tabel (Markdown) untuk menyalin hasil pengujian ke README.
+
+***Dataset yang digunakan:**
 - Sumber data: Data dummy yang dibuat secara otomatis melalui program.
 - Jumlah data: Bervariasi berdasarkan ukuran input yang diuji.
 - Struktur penyimpanan: Array objek mahasiswa.
@@ -166,7 +184,30 @@ Pengujian running time dilakukan untuk mengetahui perbedaan waktu eksekusi antar
 | 5.000 | [Hasil] | [Hasil] |
 | 10.000 | [Hasil] | [Hasil] |
 
-**Metode pengukuran:**
+### 7.1 Konfigurasi Pengujian
+
+Pengukuran dilakukan menggunakan website pengukur running time yang disediakan pada Toolkit Praktik AKA.
+
+Konfigurasi pengujian:
+- Bahasa pemrograman benchmark: JavaScript.
+- Metode pengukuran: `performance.now()`.
+- Ukuran input: 100, 500, 1.000, 2.000, dan 3.000 data mahasiswa.
+- Kondisi pencarian: Worst case (NIM tidak ditemukan).
+- Jumlah pengulangan: 5 kali untuk setiap ukuran input.
+- Dataset: Data dummy yang dibuat secara otomatis.
+- Data yang digunakan: Dataset yang sama untuk algoritma iteratif dan rekursif.
+
+Pengukuran dilakukan pada proses algoritma pencarian, tanpa memasukkan proses pembuatan dataset dan tampilan output ke dalam waktu eksekusi.
+
+### 7.2 Tabel Hasil Pengukuran
+
+[Tempelkan tabel hasil pengukuran dari website penguji running time di sini.]
+
+### 7.3 Grafik Perbandingan
+
+![Grafik perbandingan running time](screenshots/grafik-running-time.png)
+
+Grafik ini menunjukkan perbandingan rata-rata waktu eksekusi Sequential Search iteratif dan rekursif berdasarkan ukuran input yang diuji.
 
 Langkah pengukuran:
 1. Menyiapkan dataset dengan ukuran input yang berbeda.
